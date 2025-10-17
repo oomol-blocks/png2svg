@@ -5,3 +5,13 @@ scripts:
   bootstrap: |
     npm install
     poetry install --no-root
+name: png2svg
+repository: https://github.com/oomol-blocks/png2svg
+releaseNotes: |-
+  - Batch & Single File Conversion
+  - Intelligent Pixel-to-Vector
+  - File Size Optimization
+description: Convert PNG images to scalable SVG vector graphics with intelligent
+  pixel optimization.
+icon: ./icon.png
+displayName: PNG to SVG

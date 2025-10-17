@@ -25,4 +25,4 @@ executor:
     entry: main.ts
     spawn: false
 title: png2svg
-icon: ":skill-icons:typescript:"
+icon: "../..//icon.png"
