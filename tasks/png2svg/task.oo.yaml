@@ -1,0 +1,28 @@
+ui:
+  default_width: 450
+inputs_def:
+  - handle: logo
+    json_schema:
+      type: array
+    value:
+      []
+    schema_overrides:
+      - path: 0
+        schema:
+          type: string
+          ui:widget: file
+  - handle: outputDir
+    json_schema:
+      type: string
+      ui:widget: dir
+outputs_def:
+  - handle: output
+    json_schema:
+      {}
+executor:
+  name: nodejs
+  options:
+    entry: main.ts
+    spawn: false
+title: png2svg
+icon: ":skill-icons:typescript:"
